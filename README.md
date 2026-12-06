@@ -1,7 +1,8 @@
+<!-- Profile source: .github/profile.template.md -->
 <h2 align='center'><samp><strong>Hi there 👋, I am Arslan Khalid</strong></samp></h2>
 
 <div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Animated illustration of a programmer" />
   <div id="badges">
     <a href="https://www.linkedin.com/in/iamarslankhalid/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
@@ -19,121 +20,76 @@
       <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter Badge"/>
     </a>
   </div>
-  </br>
-  <img src="https://komarev.com/ghpvc/?username=iamarslankhalid&style=flat-square&color=blue" alt=""/>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=iamarslankhalid&style=flat-square&color=blue" alt="Profile views" />
 </div>
 
-<h3 align='center'><strong><a href="https://www.linkedin.com/in/iamarslankhalid/" target="_blank">Portfolio🌐</a></strong></h3>
-<p align='center'>Data Science | Machine Learning | Artificial Intelligence | Analytics</p>
+<h3 align='center'><strong><a href="https://iarslankhalid.netlify.app/" target="_blank">Portfolio🌐</a></strong></h3>
+<p align='center'>Data Science | Machine Learning | AI Applications | Analytics</p>
 
-<p align='left'> 📫 I'm a Computer Science graduate with four years of experience in Data Science, Machine Learning, and Analytics. I work with Python, SQL, data modeling, ETL, and AI-powered applications — I take messy data and turn it into something useful and practical.</p>
+<p align="center"><a href="#industry-work">Industry work</a> &nbsp;·&nbsp; <a href="#models-and-applications">Models and applications</a> &nbsp;·&nbsp; <a href="#github-activity">GitHub activity</a></p>
 
-I am a `Data & AI Engineer` <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> based in Islamabad.
+I'm a **data scientist at United Bank Limited (UBL)** in Islamabad. I use Python and SQL to help auditors review scanned forms and investigate transaction exceptions. My Power BI and Tableau work covers engineering workforce planning and customer engagement.
 
-- :telescope: Currently working at **United Bank Limited (UBL)** with the Audit Department's Data Science Team (SEAP Program), building AI-powered tools that automate audit and compliance workflows.
+## Industry work
 
-- :briefcase: Previously a **Data Analyst at the Pakistan Engineering Council (PEC)** — SQL analysis, Power BI dashboards, and predictive models for engineering licensing data — and a **Data Consultant at Convergent Business Technologies**.
+### Account-opening form review · UBL
 
-- :trophy: My Final Year Project, **ACELT** (an AI-integrated learning platform built with Flutter, Firebase, and a Gemini-powered RAG system), won **1st Place at CUI Wah Open House 2025**.
+I built an on-premises OCR pipeline that checks scanned account-opening forms for missing or malformed fields. Auditors upload **up to 1,000 forms per batch** and receive exceptions in their existing Excel report. A dashboard lets them trace recurring errors to a branch, region or account-opening channel.
 
-- :seedling: Graduated with a **BS in Computer Science from COMSATS University Islamabad** (2022 – 2026), where I also served as **President of the ACM CUI Wah Chapter**, organizing workshops that reached 200+ students.
+### Engineer registration · Pakistan Engineering Council
 
-- :zap: In my free time, I enjoy learning new data science techniques, working on personal projects, and reading tech articles.
+I reconciled **411,547 engineer registration records** in SQL and built a **Power BI** dashboard covering 32 disciplines. Planners could compare registrations for the same discipline across seven provinces and regions when reviewing program locations and seat allocations.
 
-## 🚀 Skills
+### Dognition engagement · Convergent Business Technologies (CBT)
 
-💻 **Languages**<br>
+I built a **Tableau** funnel to see where owners stopped during a 20-game assessment. Across 17,828 dogs, **27.9% completed all 20 games**. Annual members averaged 14 tests per dog, compared with 3.9 for free users. The dashboard let the team investigate which stages accounted for the gap.
 
-![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python&logoColor=white&labelColor=3776AB)
-![SQL](https://img.shields.io/badge/-SQL-000000?style=flat&logo=databricks&logoColor=white&labelColor=336791)
-![markdown](https://img.shields.io/badge/-markdown-000000?style=flat&logo=markdown&logoColor=white&labelColor=000000)
+[Explore the OCR, registration and Dognition case studies in my portfolio](https://iarslankhalid.netlify.app/#work)
 
-📊 **Data Analytics** <br>
+## Models and applications
 
-![Power BI](https://img.shields.io/badge/-Power%20BI-000000?style=flat&logo=powerbi&logoColor=white&labelColor=F2C811)
-![Tableau](https://img.shields.io/badge/-Tableau-000000?style=flat&logo=tableau&logoColor=white&labelColor=E97627)
-![Excel](https://img.shields.io/badge/-Excel-000000?style=flat&logo=microsoft-excel&logoColor=white&labelColor=217346)
+### ThyroLens · Explainable machine learning
 
-📚 **Libraries** <br>
+I built an educational app that explains predictions from thyroid lab results. On **1,536 held-out records**, the random forest scored **0.939 macro F1**. It identified 42 of 48 hyperthyroid cases, the smallest class in the evaluation.
 
-![pandas](https://img.shields.io/badge/-pandas-000000?style=flat&logo=pandas&logoColor=white&labelColor=150458)
-![numpy](https://img.shields.io/badge/-numpy-000000?style=flat&logo=numpy&logoColor=white&labelColor=013243)
-![matplotlib](https://img.shields.io/badge/-matplotlib-000000?style=flat&logo=matplotlib&logoColor=white&labelColor=11557C)
-![seaborn](https://img.shields.io/badge/-seaborn-000000?style=flat&logo=python&logoColor=white&labelColor=4C72B0)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-000000?style=flat&logo=scikit-learn&logoColor=white&labelColor=F7931E)
-![NLP](https://img.shields.io/badge/-NLP-000000?style=flat&logo=huggingface&logoColor=white&labelColor=5A29E4)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-000000?style=flat&logo=tensorflow&logoColor=white&labelColor=FF6F00)
-![Keras](https://img.shields.io/badge/-Keras-000000?style=flat&logo=Keras&logoColor=white&labelColor=FF0000)
-![PyTorch](https://img.shields.io/badge/-PyTorch-000000?style=flat&logo=pytorch&logoColor=white&labelColor=EE4C2C)
+[Source code](https://github.com/iamarslankhalid/Thyrolens) · [Confusion matrix](thyrolens-evaluation.png) · [Model card](https://github.com/iamarslankhalid/Thyrolens/blob/main/models/MODEL_CARD.md)
 
-🌐 **Frameworks** <br>
+| Project | Decision or result |
+| --- | --- |
+| **Cell2Cell churn scoring** · CBT | A random forest found 77.4% of churners at 34.2% precision on a held-out set of 15,315 subscribers. I scored a separate 20,000 subscribers to prioritize retention outreach. |
+| **Transaction monitoring** · UBL | I built Tableau views that let auditors follow changes in transaction volume down to individual failures and limit exceptions. |
+| **Adventure Works sales warehouse** · CBT | I traced inflated revenue to a one-to-many join and reconciled the Power BI measures against PostgreSQL totals at order-line level. |
 
-![Streamlit](https://img.shields.io/badge/-Streamlit-000000?style=flat&logo=streamlit&logoColor=white&labelColor=FF4B4B)
-![Python (Django)](https://img.shields.io/badge/-Python%20(Django)-000000?style=flat&logo=django&logoColor=white&labelColor=092E20)
-![Python (Flask)](https://img.shields.io/badge/-Python%20(Flask)-000000?style=flat&logo=flask&logoColor=white&labelColor=000000)
+<details>
+<summary><strong>More public code · ACELT and spam classification</strong></summary>
 
-🕸️ **Web Scraping** <br>
+- **ACELT.** In a three-person team, I integrated Gemini with IELTS and TOEFL rubrics to give learners feedback on their writing and speaking. [Learner app](https://github.com/iamarslankhalid/acelt) · [Admin portal](https://github.com/iamarslankhalid/aceltAdmin)
+- **Spam classification.** Two models recorded zero false positives on the same test set. The SVM caught 129 of 145 spam messages, while nearest neighbors caught 42. [Comparison notebook](https://github.com/iamarslankhalid/Email-Spam-Classifier/blob/HEAD/email_spam_classifier.ipynb)
 
-![Beautiful Soup](https://img.shields.io/badge/-Beautiful%20Soup-000000?style=flat&logo=python&logoColor=white&labelColor=306998)
-![Scrapy](https://img.shields.io/badge/-Scrapy-000000?style=flat&logo=python&logoColor=white&labelColor=60A839)
-![Selenium](https://img.shields.io/badge/-Selenium-000000?style=flat&logo=selenium&logoColor=white&labelColor=43B02A)
-![Playwright](https://img.shields.io/badge/-Playwright-000000?style=flat&logo=playwright&logoColor=white&labelColor=2EAD33)
-![Requests](https://img.shields.io/badge/-Requests-000000?style=flat&logo=python&logoColor=white&labelColor=000000)
+</details>
 
-🛠️ **Tools** <br>
+## GitHub activity
 
-![Git](https://img.shields.io/badge/-Git-000000?style=flat&logo=git&logoColor=F05032&labelColor=ffffff)
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=flat&logo=github&logoColor=000000&labelColor=ffffff)
-![GitLab](https://img.shields.io/badge/-GitLab-000000?style=flat&logo=gitlab&logoColor=white&labelColor=FC6D26)
-![Visual Studio Code](https://img.shields.io/badge/-VSCode-000000?style=flat&logo=visual-studio-code&labelColor=007ACC)
-![Jupyter](https://img.shields.io/badge/-Jupyter-000000?style=flat&logo=jupyter&logoColor=white&labelColor=FFC012)
-![Figma](https://img.shields.io/badge/-Figma-000000?style=flat&logo=figma&logoColor=white&labelColor=F24E1E)
+### Languages in my public repositories
 
-🛢 **Database** <br>
+![Repository languages by share of code bytes](.github/metrics/public-languages.svg)
 
-![Microsoft SQL Server](https://img.shields.io/badge/-SQL%20Server-000000?style=flat&logo=microsoftsqlserver&logoColor=white&labelColor=CC2927)
-![MySQL](https://img.shields.io/badge/-MySQL-000000?style=flat&logo=mysql&labelColor=ffffff)
-![Firebase](https://img.shields.io/badge/-Firebase-000000?style=flat&logo=firebase&logoColor=white&labelColor=FFCA28)
+### Contribution calendar
 
-## 🔝 **Featured Projects**
+![Isometric contribution calendar covering 26 weeks](.github/metrics/contribution-calendar.svg)
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| 🏆 **[ACELT](https://github.com/iamarslankhalid/acelt)** | AI-integrated learning platform with a Gemini-powered mock test engine — *1st Place, CUI Wah Open House 2025* | `Flutter` `Firebase` `Python` `RAG` |
-| 🩺 **[Thyroid Disease Detection](https://github.com/iamarslankhalid/Thyroid-Disease-Detection)** | ML pipeline classifying thyroid conditions at **91.6%** test accuracy | `Python` `scikit-learn` `Pandas` |
-| 📈 **[Sales Dashboard](https://github.com/iamarslankhalid/Sales-Dashboard)** | Interactive sales insights with forecasting for strategic decisions | `Power BI` `DAX` |
-| 👥 **[HR Analytics Dashboard](https://github.com/iamarslankhalid/HR-Analytics-Dashboard)** | Attrition drivers and hiring insights in dark & light themes | `Power BI` `DAX` |
+<details>
+<summary><strong>Coding patterns by day of the week</strong></summary>
 
-<p align="center">
-  <a href="https://github.com/iamarslankhalid?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-Explore%20All%20Repos-2962FF?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+![GitHub activity by weekday](.github/metrics/coding-patterns.svg)
 
-## <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='25' /> **GitHub Stats**
+</details>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamarslankhalid&theme=github_dark" />
-    <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamarslankhalid&theme=github" alt="GitHub Stats" />
-  </picture>
-  <img width="50%" src="https://streak-stats.demolab.com?user=iamarslankhalid&hide_border=true&background=00000000&stroke=00000000&ring=0366D6&fire=0366D6&currStreakNum=0366D6&currStreakLabel=0366D6&sideNums=77909C&sideLabels=77909C&dates=6A737D" alt="Contribution Streak" />
-</p>
+<sub>Metrics powered by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
 
-## 📈 **Profile Summary**
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iamarslankhalid&theme=github_dark" />
-    <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iamarslankhalid&theme=github" alt="Top Languages by Commit" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamarslankhalid&theme=github_dark" />
-    <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamarslankhalid&theme=github" alt="Top Languages by Repository" />
-  </picture>
-</p>
+BS in Computer Science, **COMSATS University Islamabad, Wah Campus** · Former president, ACM student chapter
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamarslankhalid&theme=github_dark" />
-    <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamarslankhalid&theme=github" alt="Contribution Activity" />
-  </picture>
-</p>
+[Portfolio](https://iarslankhalid.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/iamarslankhalid/) · [Email](mailto:iarslankhalidd@gmail.com)

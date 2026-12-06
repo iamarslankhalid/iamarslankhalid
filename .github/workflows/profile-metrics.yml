@@ -1,0 +1,38 @@
+name: Render GitHub profile README
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - .github/profile.template.md
+      - .github/workflows/profile-metrics.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate the README and embedded activity dashboard
+        uses: lowlighter/metrics@366f8b9dfe3a59656c67d5dcad9950f59c9bc96d
+        with:
+          user: iamarslankhalid
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          committer_token: ${{ github.token }}
+          committer_branch: main
+          template: markdown
+          markdown: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/.github/profile.template.md
+          markdown_cache: .github/metrics
+          filename: README.md
+          config_output: markdown
+          config_timezone: Asia/Karachi
+          plugin_habits: yes
+          plugin_isocalendar: yes
+          plugin_languages: yes
