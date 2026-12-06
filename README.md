@@ -73,16 +73,16 @@ I built an educational app that explains predictions from thyroid lab results. O
 
 ### Languages in my public repositories
 
-![Repository languages by share of code bytes](.github/metrics/public-languages.svg)
+<img src="https://github.com/iamarslankhalid/iamarslankhalid/blob/main/.github/metrics/public-languages.svg">
 
 ### Contribution calendar
 
-![Isometric contribution calendar covering 26 weeks](.github/metrics/contribution-calendar.svg)
+<img src="https://github.com/iamarslankhalid/iamarslankhalid/blob/main/.github/metrics/contribution-calendar.svg">
 
 <details>
 <summary><strong>Coding patterns by day of the week</strong></summary>
 
-![GitHub activity by weekday](.github/metrics/coding-patterns.svg)
+<img src="https://github.com/iamarslankhalid/iamarslankhalid/blob/main/.github/metrics/coding-patterns.svg">
 
 </details>
 
